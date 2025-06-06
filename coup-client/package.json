@@ -1,7 +1,7 @@
 {
   "name": "coup-client",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
   "dependencies": {
     "@testing-library/jest-dom": "^4.2.4",
     "@testing-library/react": "^9.4.0",
@@ -19,8 +19,8 @@
     "socket.io-client": "^2.3.0"
   },
   "scripts": {
-    "start": "PORT=3000 react-scripts start",
-    "start-pc": "set PORT=3000 && react-scripts start",
+    "start": "set PORT=80 && react-scripts start",
+    "start-pc": "set PORT=80 && react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
